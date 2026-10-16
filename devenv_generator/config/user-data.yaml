@@ -1,0 +1,11 @@
+#cloud-config
+ssh_pwauth: true
+chpasswd:
+  expire: false
+users:
+  - name: taskmaster
+    sudo: ["ALL=(ALL) NOPASSWD:ALL"]
+    groups: sudo
+    shell: /bin/bash
+    lock_passwd: false
+    plain_text_passwd: password
