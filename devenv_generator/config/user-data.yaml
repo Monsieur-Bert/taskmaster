@@ -14,8 +14,13 @@ packages:
 - build-essential
 - cmake
 - rustup
+- python3
+- pipx
+- git
 
 runcmd:
   - sudo -u taskmaster rustup default stable
+  - sudo -u taskmaster pipx install pre-commit
+  - sudo -u taskmaster ssh-keygen -t rsa -b 4096 -N "" -f /home/taskmaster/.ssh/taskmaster
 
 
