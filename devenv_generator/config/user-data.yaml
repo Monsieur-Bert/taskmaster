@@ -9,3 +9,13 @@ users:
     shell: /bin/bash
     lock_passwd: false
     plain_text_passwd: password
+
+packages:
+- build-essential
+- cmake
+- rustup
+
+runcmd:
+  - sudo -u taskmaster rustup default stable
+
+
