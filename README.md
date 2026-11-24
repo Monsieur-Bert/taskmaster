@@ -5,7 +5,7 @@
 
 - Follows the Usage guide describes into `devenv_generator_README.md`,
 - Connect to the vm and :
-- Register the `~/.ssh/taskmaster.pub` sshkey into your gitlab account,
+- Register the `~/.ssh/id_ed25519.pub` sshkey into your gitlab account,
 - Configure your git account, clone the git project and install the pre-commit configuration,
 ```bash
 git config --global user.name "<change_me>" && \
