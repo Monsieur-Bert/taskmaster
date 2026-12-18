@@ -87,7 +87,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "taskmaster-protocol"
+name = "taskmaster-ipc"
 version = "0.1.0"
 dependencies = [
  "serde",

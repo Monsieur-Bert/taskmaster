@@ -14,3 +14,14 @@
     pre-commit install
     ```
 - Se connecter à la VM avec l'outil de son choix, comme *vs-code remote-ssh*
+
+## Obtenir la documentation des Crates
+- Depuis le dossier du proje de la machine Virtuelle:
+```bash
+cargo doc
+python3 -m http.server 8000 --directory target/doc
+```
+- Faire un port forwarding vers l'hôte:
+    - Dans *vs-code*: `Terminal > New Terminal > Ports > Add Port`,
+    - Spécifier le port ouvert dans la VM `8000`, qui va automatiquement configurer une "forward address" sur le même port de l'hôte. (modifiable selon les ports disponibles de la machine hôte)
+- La documentation du projet est aller disponibel sur l'hôte à l'adresse `http://localhost:8000/` depuis un naviguateur

@@ -1,5 +1,5 @@
 [package]
-name = "taskmaster-protocol"
+name = "taskmaster-ipc"
 version.workspace = true
 edition.workspace = true
 
