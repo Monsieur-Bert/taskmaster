@@ -1,7 +1,0 @@
-[package]
-name = "taskmaster-protocol"
-version.workspace = true
-edition.workspace = true
-
-[lints]
-workspace = true
